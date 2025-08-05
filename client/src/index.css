@@ -1,0 +1,20 @@
+/* Reset some default margins/paddings */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+/* Set default font & background */
+body {
+  font-family: Roboto, Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Ensure consistent box sizing */
+* {
+  box-sizing: border-box;
+}
